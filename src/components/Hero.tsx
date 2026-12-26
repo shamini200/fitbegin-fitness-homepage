@@ -1,0 +1,3 @@
+export default function Hero(){
+ return <section id="home" className="hero"><div className="hero-inner"><div className="hero-copy"><p className="eyebrow">— &nbsp; UNLEASH YOUR POTENTIAL</p><h1>Once you start<br/><span>EXERCISING</span><br/>Never Stop</h1><p>As soon as you start using our advanced training methodologies, you will see how effective and transformative they are. Start your journey to a healthier you today.</p><div className="stats"><div><b>500+</b><small>MEMBERS</small></div><div><b>50+</b><small>TRAINERS</small></div></div></div><div className="hero-art"><img src="/images/hero.jpg" alt="Athlete jumping in workout clothing"/></div></div></section>
+}

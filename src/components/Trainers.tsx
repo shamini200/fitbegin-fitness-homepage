@@ -1,0 +1,3 @@
+import Title from "./Title";
+const trainers=[["Alex Carter","Strength Coach"],["Iron Zen","Fitness Coach"],["FlexFuel","Cardio Trainer"],["Andy Joy","Bodybuilding Coach"]];
+export default function Trainers(){return <section id="trainers" className="wrap"><Title text="Our Trainers" subtitle="Dedicated to helping you achieve your fitness goals with personalized guidance and motivation."/><div className="trainer-grid">{trainers.map(([name,role],i)=><figure className="trainer-card" key={name}><img src={`/images/trainer${i+1}.jpg`} alt={name}/><figcaption><b>{name}</b><small>{role}</small></figcaption></figure>)}</div></section>}
